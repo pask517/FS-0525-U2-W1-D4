@@ -1,0 +1,23 @@
+body {
+  background-color: rgb(156, 156, 156);
+}
+section > article {
+  width: 150px;
+  height: 150px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+article > p {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+article.rotate {
+  background-color: rgb(79, 185, 255);
+  transform: rotate(48deg);
+}
+article.rotate p {
+  transform: rotate(143deg);
+}
